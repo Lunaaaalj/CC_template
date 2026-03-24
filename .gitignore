@@ -1,0 +1,178 @@
+# ── Build output ──────────────────────────────────────────────────────────────
+build/
+out/
+cmake-build-*/
+_build/
+*.cmake.in
+
+# ── Compiled object files ─────────────────────────────────────────────────────
+*.o
+*.obj
+*.lo
+*.slo
+
+# ── Static / shared libraries ─────────────────────────────────────────────────
+*.a
+*.la
+*.lai
+*.so
+*.so.*
+*.dylib
+*.dll
+*.lib
+
+# ── Executables ───────────────────────────────────────────────────────────────
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# ── Debug / core dumps ────────────────────────────────────────────────────────
+*.dSYM/
+*.su
+*.idb
+*.pdb
+core
+core.*
+
+# ── Dependency files ──────────────────────────────────────────────────────────
+*.d
+*.deps
+
+# ── CMake generated ───────────────────────────────────────────────────────────
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+CPackConfig.cmake
+CPackSourceConfig.cmake
+install_manifest.txt
+compile_commands.json
+
+# ── clangd ───────────────────────────────────────────────────────────────────
+.cache/
+
+# ── IDEs ─────────────────────────────────────────────────────────────────────
+# CLion / JetBrains
+.idea/
+*.iml
+*.ipr
+*.iws
+cmake-build-debug/
+cmake-build-release/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.xcuserstate
+
+# Visual Studio
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docview
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.VC.opendb
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+ipch/
+
+# Eclipse
+.metadata
+.classpath
+.project
+.settings/
+.loadpath
+
+# KDevelop
+*.kdevelop
+*.kdev4
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# Vim
+*.swp
+*.swo
+*.un~
+Session.vim
+.netrwhist
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ── Sanitizer / profiling output ──────────────────────────────────────────────
+*.gcda
+*.gcno
+*.gcov
+gmon.out
+perf.data
+perf.data.old
+callgrind.out.*
+massif.out.*
+cachegrind.out.*
+
+# ── Package managers ─────────────────────────────────────────────────────────
+vcpkg_installed/
+_deps/
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+Testing/

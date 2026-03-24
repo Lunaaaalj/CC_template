@@ -1,0 +1,65 @@
+# .clang-format — LLVM-based style with minor ergonomic tweaks
+# Run:  clang-format -i <file>
+#       make format            (formats all sources via Makefile)
+
+BasedOnStyle: LLVM
+
+# ── Indentation ───────────────────────────────────────────────────────────────
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ContinuationIndentWidth: 4
+
+# ── Line length ───────────────────────────────────────────────────────────────
+ColumnLimit: 100
+
+# ── Braces ────────────────────────────────────────────────────────────────────
+BreakBeforeBraces: Allman
+InsertBraces: true          # always add braces around if/for/while bodies (clang-format 15+)
+
+# ── Spaces ────────────────────────────────────────────────────────────────────
+SpaceBeforeParens: ControlStatements
+SpaceInEmptyParentheses: false
+SpacesInParentheses: false
+SpacesInSquareBrackets: false
+SpaceAfterCStyleCast: false
+SpaceBeforeAssignmentOperators: true
+
+# ── Pointer / reference alignment ────────────────────────────────────────────
+PointerAlignment: Right       # int *p  (C-style)
+ReferenceAlignment: Right
+
+# ── Include ordering ─────────────────────────────────────────────────────────
+SortIncludes: CaseSensitive
+IncludeBlocks: Regroup
+IncludeCategories:
+  # 1. Associated header (e.g. foo.h when editing foo.c)
+  - Regex: '^".*\.h(pp)?"'
+    Priority: 1
+  # 2. System / standard library headers
+  - Regex: '^<(assert|complex|ctype|errno|fenv|float|inttypes|iso646|limits|locale|math|setjmp|signal|stdalign|stdarg|stdatomic|stdbool|stddef|stdint|stdio|stdlib|stdnoreturn|string|tgmath|threads|time|uchar|wchar|wctype)\.h>'
+    Priority: 2
+  - Regex: '^<'
+    Priority: 3
+
+# ── Alignment ────────────────────────────────────────────────────────────────
+AlignConsecutiveAssignments: false
+AlignConsecutiveDeclarations: false
+AlignTrailingComments: true
+
+# ── Short constructs ─────────────────────────────────────────────────────────
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortCaseLabelsOnASingleLine: false
+
+# ── Function / call formatting ────────────────────────────────────────────────
+BinPackArguments: false
+BinPackParameters: false
+AlwaysBreakAfterReturnType: None
+
+# ── C++ specific ──────────────────────────────────────────────────────────────
+AccessModifierOffset: -4
+ConstructorInitializerAllOnOneLineOrOnePerLine: true
+BreakConstructorInitializers: BeforeComma
+Cpp11BracedListStyle: true
